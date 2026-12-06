@@ -12,9 +12,9 @@ export async function getMyProfile(userId) {
 }
 
 // Créer le profil
-export async function createMyProfile(userId, data) {
 
-    if (!data || typeof data !== "object") {
+export async function createMyProfile(userId, data) {
+    if (!data || typeof data !== "object" || Array.isArray(data)) {
         throw new Error("Données du profil invalides");
     }
 
@@ -31,6 +31,7 @@ export async function createMyProfile(userId, data) {
         adresse: data.adresse?.trim() || null
     });
 }
+
 
 // Modifier le profil
 export async function updateMyProfile(userId, data) {

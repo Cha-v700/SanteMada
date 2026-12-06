@@ -10,23 +10,19 @@ import etablissementRoutes from "./routes/etablissementRoutes.js";
 const app = express();
 const PORT = process.env.PORT || 3000;
 
-// =====================================
-// 1. MIDDLEWARES
-// =====================================
+
+/* 1. MIDDLEWARES*/
+
 app.use(cors());
 app.use(express.json());
 
-// =====================================
-// 2. ROUTES API
-// =====================================
+/* 2. ROUTES API*/
 app.use("/api/auth", authRoutes);
 app.use("/api/medecins", medecinRoutes);
 app.use("/api/patients", patientRoutes);
 app.use("/api/etablissements", etablissementRoutes);
 
-// =====================================
-// 3. ROUTE D'ACCUEIL
-// =====================================
+/* 3. ROUTE D'ACCUEIL*/
 app.get("/", (req, res) => {
     res.status(200).json({
         message: "Bienvenue sur le backend SantéMada",
@@ -34,25 +30,21 @@ app.get("/", (req, res) => {
     });
 });
 
-// =====================================
-// 4. TEST DU SERVEUR
-// =====================================
+
+/* 4. TEST DU SERVEUR*/
 app.get("/test-auth", (req, res) => {
     res.status(200).send("Les routes du serveur fonctionnent !");
 });
 
-// =====================================
-// 5. ROUTE 404
-// =====================================
+
+/* 5. ROUTE 404*/
 app.use((req, res) => {
     res.status(404).json({
         message: `Route introuvable : ${req.method} ${req.originalUrl}`
     });
 });
 
-// =====================================
-// 6. DEMARRAGE DU SERVEUR
-// =====================================
+/* 6. DEMARRAGE DU SERVEUR*/
 app.listen(PORT, () => {
     console.log("--------------------------------");
     console.log(`SantéMada lancé sur http://localhost:${PORT}`);

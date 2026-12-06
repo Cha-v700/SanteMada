@@ -8,11 +8,11 @@ export async function register(req, res) {
             message: "Inscription réussie",
             user
         });
-    } catch (error) {
-        const status = error.message === "Cet email est déjà utilisé" ? 409 : 400;
+        } catch (error) {
+        console.error("ERREUR AUTHENTIFICATION :", error);
 
-        res.status(status).json({
-            message: error.message
+        return res.status(401).json({
+            message: error.message || "Échec de l'authentification"
         });
     }
 }
