@@ -1,34 +1,78 @@
-# SantéMada — Plateforme nationale de santé numérique
+# SantéMada – Plateforme Nationale de Santé Numérique
 
-Projet de stage : une plateforme web pour centraliser la gestion des
-services de santé à Madagascar.
+## 1. Présentation du projet
 
-## Fonctionnalités prévues
-- Recherche de professionnels et d'établissements de santé
-- Prise de rendez-vous
-- Espaces patient, professionnel et administrateur
+**SantéMada** est une plateforme numérique de santé conçue pour faciliter l'accès aux services sanitaires à Madagascar. Elle a pour objectif de centraliser les informations relatives aux patients, aux professionnels de santé et aux établissements sanitaires au sein d'un système informatique unique.
 
-## Technologies
-- Frontend : HTML, CSS, JavaScript, puis React
-- Backend : Node.js, Express.js
-- Base de données : MySQL
+La plateforme vise à simplifier les interactions entre les patients et les professionnels de santé grâce à des services numériques permettant notamment la recherche de médecins, la prise de rendez-vous et la gestion des informations personnelles.
 
-## Structure du dépôt
-- `maquette-html/` : la maquette (HTML, CSS, JavaScript)
-- `frontend/` : le projet React
+Ce projet s'inscrit dans une démarche de transformation numérique du secteur de la santé à Madagascar.
 
-## Avancement
-- [x] Maquette HTML/CSS : accueil, connexion, inscription, rendez-vous
-- [x] JavaScript : recherche et filtres
-- [x] JavaScript : connexion, inscription et session utilisateur
-- [x] JavaScript : prise de rendez-vous
-- [ ] Page « Mes rendez-vous » et espace médecin
-- [ ] React (en cours)
-- [ ] Backend et base de données
+## 2. Objectifs du projet
 
-## Module Profil Patient
+- Faciliter l'accès aux informations sanitaires.
+- Centraliser les données relatives aux patients, aux professionnels et aux établissements de santé.
+- Simplifier la recherche de professionnels de santé selon leur spécialité et leur localisation.
+- Permettre la prise et le suivi des rendez-vous médicaux.
+- Proposer des espaces adaptés aux différents profils d'utilisateurs.
+- Améliorer la gestion des activités des professionnels de santé.
+- Assurer la sécurité et la confidentialité des données personnelles et médicales.
 
-Ce module permet au patient de consulter et de gérer son profil personnel.
+## 3. Fonctionnalités principales
 
-## Auteur
-Chateau Brillant
+### Espace patient
+- Création de compte et authentification.
+- Gestion du profil patient.
+- Recherche de professionnels de santé.
+- Consultation des informations des médecins.
+- Prise et suivi des rendez-vous médicaux.
+- Accès aux informations personnelles autorisées.
+
+### Espace professionnel de santé
+- Authentification sécurisée.
+- Gestion du profil professionnel.
+- Gestion de l'agenda et des rendez-vous.
+- Consultation des informations des patients autorisés.
+- Accès aux fonctionnalités selon les droits attribués.
+
+### Espace administrateur
+- Gestion des utilisateurs.
+- Gestion des patients et des professionnels.
+- Gestion des établissements sanitaires.
+- Gestion des spécialités et des services.
+- Suivi et administration de la plateforme.
+
+## 4. Technologies utilisées
+
+| Domaine | Technologies |
+|---|---|
+| Frontend | React.js, JavaScript, HTML, CSS |
+| Backend | Node.js, Express.js |
+| Base de données | MySQL |
+| API | API REST |
+| Authentification | JSON Web Token (JWT) |
+| Sécurité | Middleware et gestion des rôles |
+
+## 5. Architecture technique
+
+SantéMada repose sur une architecture client-serveur composée de trois éléments principaux :
+
+- **Frontend :** interface utilisateur développée avec React.js.
+- **Backend :** serveur développé avec Node.js et Express.js, chargé de gérer les traitements métier et les API.
+- **Base de données :** MySQL, utilisée pour stocker et organiser les données de la plateforme.
+
+Les échanges entre le frontend et le backend sont réalisés à travers des API REST. L'authentification repose sur des jetons JWT et un système de contrôle des accès selon les rôles des utilisateurs.
+
+## 6. État d'avancement
+
+Le projet est en cours de développement et de finalisation. Les travaux portent notamment sur :
+
+- La finalisation des fonctionnalités frontend.
+- L'amélioration et la vérification des API backend.
+- La consolidation de l'authentification et de la gestion des autorisations.
+- La vérification des échanges entre le frontend et le backend.
+- Les tests fonctionnels et la correction des anomalies.
+
+## 7. Objectif final
+
+L'objectif final de SantéMada est de mettre à disposition une plateforme de santé numérique centralisée, évolutive et sécurisée, adaptée au contexte malgache, permettant d'améliorer l'accès aux services sanitaires et de contribuer à la modernisation du système de santé à Madagascar.
